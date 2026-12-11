@@ -1,0 +1,27 @@
+{
+  "file": "cr7.glb",
+  "bytes": 72874820,
+  "chunks": [
+    {
+      "name": "cr7.glb.part1",
+      "size": 20971520,
+      "sha256": "80b847ea3f925d238e7cf7c04e68f3ce2308d29f67197f291006cddb1a196728"
+    },
+    {
+      "name": "cr7.glb.part2",
+      "size": 20971520,
+      "sha256": "03dfff37c5751da4a837d9c3e075539743937e14176f4439480a6e643debf413"
+    },
+    {
+      "name": "cr7.glb.part3",
+      "size": 20971520,
+      "sha256": "b825041fd940ce899fe34565c7abc78c3888c3d2985fc165a9e07c9d1e1e3d24"
+    },
+    {
+      "name": "cr7.glb.part4",
+      "size": 9960260,
+      "sha256": "9e0b5a6b4c03f51ed83feb38f1567929b929431fc188a12b9184205eb177c12d"
+    }
+  ],
+  "sha256": "0182d04777f90e1bd96c197db83c64435cd3667230abdfaba769472a6280ed6d"
+}
